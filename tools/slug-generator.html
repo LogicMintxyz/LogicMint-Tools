@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Slug Generator - LogicMint Tools</title>
+    <meta name="description" content="A tool to convert text into a URL-friendly slug.">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -12,7 +13,11 @@
     <main>
         <section class="tool-container">
             <h1>Slug Generator</h1>
-            <p>This tool is coming soon!</p>
+            <input type="text" id="text-input" placeholder="Enter text to convert to a slug...">
+            <div class="buttons">
+                <button id="generate-slug-btn">Generate Slug</button>
+            </div>
+            <input type="text" id="slug-output" placeholder="Generated slug..." readonly>
         </section>
     </main>
 
@@ -20,5 +25,6 @@
 
     <script src="../js/tools-data.js"></script>
     <script src="../js/script.js"></script>
+    <script src="../js/slug-generator.js"></script>
 </body>
 </html>

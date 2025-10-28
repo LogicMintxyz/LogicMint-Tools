@@ -65,7 +65,7 @@ const tools = [
     { id: 'remove-duplicate-lines', name: 'Remove Duplicate Lines', category: '✍️ Text Tools', url: 'tools/remove-duplicate-lines.html', description: 'Remove duplicate lines from a text.' },
     { id: 'reverse-text-tool', name: 'Reverse Text Tool', category: '✍️ Text Tools', url: 'tools/reverse-text-tool.html', description: 'Reverse the characters in your text.' },
     { id: 'lorem-ipsum-generator', name: 'Lorem Ipsum Generator', category: '✍️ Text Tools', url: 'tools/lorem-ipsum-generator.html', description: 'Generate Lorem Ipsum placeholder text.' },
-    { id: 'find-replace-tool', name: 'Find & Replace Tool', category: '✍️ Text Tools', url: 'tools/find-replace-tool.html', description: 'Find and replace text.' },
+    { id: 'find-replace-tool', name: 'Find & Replace Tool', category: '✍️ Text Tools', url: 'tools/find-and-replace-tool.html', description: 'Find and replace text.' },
     { id: 'text-to-speech', name: 'Text to Speech', category: '✍️ Text Tools', url: 'tools/text-to-speech.html', description: 'Convert text to speech.' },
     { id: 'speech-to-text', name: 'Speech to Text', category: '✍️ Text Tools', url: 'tools/speech-to-text.html', description: 'Convert speech to text.' },
     { id: 'emoji-translator', name: 'Emoji Translator', category: '✍️ Text Tools', url: 'tools/emoji-translator.html', description: 'Translate text to emojis.' },

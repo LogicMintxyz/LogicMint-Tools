@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Text Summarizer - LogicMint Tools</title>
+    <meta name="description" content="Summarize long articles or text into a few key sentences.">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -12,7 +13,15 @@
     <main>
         <section class="tool-container">
             <h1>Text Summarizer</h1>
-            <p>This tool is coming soon!</p>
+            <textarea id="text-input" placeholder="Enter or paste the text you want to summarize..."></textarea>
+            <div class="input-group">
+                <label for="sentence-count">Number of Sentences in Summary:</label>
+                <input type="number" id="sentence-count" value="3" min="1" max="20">
+            </div>
+            <div class="buttons">
+                <button id="summarize-btn">Summarize</button>
+            </div>
+            <textarea id="summary-output" placeholder="The summary will appear here..." readonly></textarea>
         </section>
     </main>
 
@@ -20,5 +29,6 @@
 
     <script src="../js/tools-data.js"></script>
     <script src="../js/script.js"></script>
+    <script src="../js/text-summarizer.js"></script>
 </body>
 </html>

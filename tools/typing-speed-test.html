@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Typing Speed Test - LogicMint Tools</title>
+    <meta name="description" content="Test your typing speed and accuracy with this interactive tool.">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -12,7 +13,22 @@
     <main>
         <section class="tool-container">
             <h1>Typing Speed Test</h1>
-            <p>This tool is coming soon!</p>
+            <div id="test-passage" class="typing-passage"></div>
+            <textarea id="typing-input" placeholder="Start typing here..."></textarea>
+            <div class="stats-container">
+                <div class="stat">
+                    <p>Time: <span id="timer">0s</span></p>
+                </div>
+                <div class="stat">
+                    <p>WPM: <span id="wpm">0</span></p>
+                </div>
+                <div class="stat">
+                    <p>Accuracy: <span id="accuracy">100%</span></p>
+                </div>
+            </div>
+            <div class="buttons">
+                <button id="restart-btn">Restart Test</button>
+            </div>
         </section>
     </main>
 
@@ -20,5 +36,6 @@
 
     <script src="../js/tools-data.js"></script>
     <script src="../js/script.js"></script>
+    <script src="../js/typing-speed-test.js"></script>
 </body>
 </html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find and Replace Tool - LogicMint Tools</title>
+    <meta name="description" content="An online tool to find and replace text within a larger body of text.">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="tool-container">
+            <h1>Find and Replace Tool</h1>
+            <textarea id="source-text" placeholder="Enter the source text..."></textarea>
+            <div class="input-group">
+                <input type="text" id="find-text" placeholder="Find">
+                <input type="text" id="replace-text" placeholder="Replace with">
+            </div>
+            <div class="buttons">
+                <button id="replace-btn">Replace</button>
+            </div>
+            <textarea id="result-text" placeholder="Result..." readonly></textarea>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="../js/tools-data.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="../js/find-and-replace-tool.js"></script>
+</body>
+</html>
